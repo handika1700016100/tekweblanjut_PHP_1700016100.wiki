@@ -2,7 +2,6 @@
 
  - Tampilan coding Latihan1_hello.php
 ![1fix](https://user-images.githubusercontent.com/62321356/84568622-d2bf0100-adaa-11ea-8ecf-003c41ca9755.png)
- -
 ![2](https://user-images.githubusercontent.com/62321356/84568208-fdf42100-ada7-11ea-9f76-e25f38015c3e.png)
 ![5](https://user-images.githubusercontent.com/62321356/84568202-fa609a00-ada7-11ea-8ff4-f59c0f33c230.png)
 
